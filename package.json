@@ -1,0 +1,22 @@
+{
+  "name": "brigantinus-housetest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fan-Quiz-Remake „Brigantinus Häusertest“ mit Three.js, Roben-Zuteilung und 16 Fragen.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^6.0.1",
+    "@fontsource/crimson-pro": "^6.0.2",
+    "@fontsource/manrope": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
