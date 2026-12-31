@@ -1,0 +1,6 @@
+node_modules/
+dist/
+shots/
+site-id.txt
+.DS_Store
+*.log
